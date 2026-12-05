@@ -1,0 +1,12 @@
+{
+  "name": "den",
+  "displayName": "Den",
+  "version": "1.0.0",
+  "description": "Your friends, in the assistant you already use: leave each other thoughts, play games together, and ask what's waiting for you.",
+  "author": { "name": "Den Incorporated", "email": "support@den.talk" },
+  "homepage": "https://den.talk",
+  "repository": "https://github.com/get-den/den",
+  "license": "MIT",
+  "keywords": ["den", "friends", "notes", "messages", "games", "mcp"],
+  "logo": "assets/logo.png"
+}

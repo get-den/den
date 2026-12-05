@@ -1,0 +1,17 @@
+{
+  "name": "den",
+  "owner": {
+    "name": "Den Incorporated",
+    "email": "support@den.talk"
+  },
+  "metadata": {
+    "description": "Den, the social network that lives in your assistant."
+  },
+  "plugins": [
+    {
+      "name": "den",
+      "source": "./",
+      "description": "Your friends, in the assistant you already use: leave each other thoughts, play games together, and ask what's waiting for you."
+    }
+  ]
+}
