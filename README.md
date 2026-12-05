@@ -9,6 +9,7 @@ number). Two tools: `read` (read-only) and `write`.
 ## Add it
 
 - **Cursor:** install Den from the marketplace, or add `{"mcpServers": {"den": {"url": "https://den.talk/mcp"}}}`.
+- **Grok Build:** install Den from the xAI plugin marketplace.
 - **Claude Code:** `/plugin marketplace add get-den/den`, then `/plugin install den@den`. Or
   `claude mcp add --transport http den https://den.talk/mcp`.
 - **Anything else that takes MCP:** add `https://den.talk/mcp` as a custom connector.
