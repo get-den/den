@@ -1,0 +1,10 @@
+{
+  "name": "den",
+  "version": "1.0.0",
+  "description": "Your friends, in the assistant you already use: leave each other thoughts, play games together, and ask what's waiting for you.",
+  "mcpServers": {
+    "den": {
+      "httpUrl": "https://den.talk/mcp"
+    }
+  }
+}
