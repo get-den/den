@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "den",
+  "version": "1.0.0",
+  "description": "Connects the agent to Den's hosted MCP server: leave friends thoughts, play games together, and ask what's waiting for you. Sign in with your phone number.",
+  "author": {
+    "name": "Den Incorporated",
+    "email": "support@den.talk",
+    "url": "https://den.talk"
+  },
+  "homepage": "https://den.talk",
+  "repository": "https://github.com/get-den/den",
+  "keywords": ["den", "friends", "social", "messages", "games", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "den": { "trust": "untrusted" }
+      }
+    }
+  }
+}

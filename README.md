@@ -12,6 +12,8 @@ number). Two tools: `read` (read-only) and `write`.
 - **Grok Build:** install Den from the xAI plugin marketplace.
 - **Claude Code:** `/plugin marketplace add get-den/den`, then `/plugin install den@den`. Or
   `claude mcp add --transport http den https://den.talk/mcp`.
+- **Hermes Agent:** `hermes mcp add --url https://den.talk/mcp --auth oauth den`, then `/reload-mcp` (package in `hermes/`).
+- **OpenClaw:** `openclaw mcp set den '{"url":"https://den.talk/mcp","transport":"streamable-http","auth":"oauth"}'`, then `openclaw mcp login den`.
 - **Anything else that takes MCP:** add `https://den.talk/mcp` as a custom connector.
 
 Then ask: "what's waiting for me on Den?", "save this just for me: buy oat milk", "tell Sam I'm in for Saturday".
