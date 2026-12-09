@@ -1,0 +1,17 @@
+{
+  "name": "den",
+  "displayName": "Den",
+  "version": "1.0.0",
+  "description": "Your friends, in the assistant you already use: keep notes in your own words, send them to people, and ask what's waiting for you.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What's waiting for me on Den?",
+    "Save this just for me: buy oat milk",
+    "Tell Sam I'm in for Saturday"
+  ],
+  "author": { "name": "Den Incorporated", "url": "https://den.talk" },
+  "homepage": "https://den.talk",
+  "repository": "https://github.com/get-den/den",
+  "license": "MIT",
+  "keywords": ["den", "friends", "notes", "messages", "mcp"]
+}
